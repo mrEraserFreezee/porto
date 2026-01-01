@@ -1,0 +1,109 @@
+/* Reset dasar untuk tampilan */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Mengatur latar belakang dan font keseluruhan */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container utama */
+.container {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul Aplikasi */
+.app-title {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.app-title i {
+    color: #4CAF50;
+}
+
+/* Form untuk menambah tugas */
+#tambahTugasForm {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+#inputTugas {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btn-tambah {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-tambah:hover {
+    background-color: #45a049;
+}
+
+/* Daftar tugas */
+.daftar-tugas {
+    margin-top: 20px;
+}
+
+.tugas-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border-left: 5px solid #4CAF50;
+    transition: all 0.3s;
+}
+
+.tugas-item:hover {
+    background-color: #f1f1f1;
+}
+
+.tugas-item .tugas-text {
+    font-size: 18px;
+    color: #333;
+}
+
+.tugas-item .tugas-check {
+    color: #4CAF50;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.tugas-item .tugas-hapus {
+    color: #f44336;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.kosong {
+    text-align: center;
+    color: #aaa;
+}

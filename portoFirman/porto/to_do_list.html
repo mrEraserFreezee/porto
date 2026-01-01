@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List | Firman Nurcahyanto</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">
+            <i class="fas fa-check-square"></i> My To-Do List
+        </h1>
+
+        <!-- Form Tambah Tugas -->
+        <form id="tambahTugasForm">
+            <input 
+                type="text" 
+                id="inputTugas" 
+                placeholder="Tambahkan tugas baru..." 
+                required
+                autocomplete="off"
+            >
+            <button type="submit" class="btn-tambah">
+                <i class="fas fa-plus"></i> Tambah
+            </button>
+        </form>
+
+        <!-- Daftar Tugas -->
+        <div id="daftarTugas" class="daftar-tugas">
+            <!-- Tugas akan ditambahkan di sini oleh JavaScript -->
+            <p class="kosong">Tidak ada tugas. Tambahkan tugas baru!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

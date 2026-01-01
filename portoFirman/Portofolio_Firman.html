@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Firman Nurcahyanto</title>
+    <link rel="stylesheet" href="Style.css">
+    <!-- Font Awesome untuk ikon (gratis) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER (STICKY NAVIGASI) -->
+    <header class="header">
+        <div class="logo">FIRMAN NC.</div>
+        <nav class="nav">
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <!-- Tombol menu mobile -->
+        <button class="menu-mobile" id="menuMobile">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- MENU MOBILE (Sembunyi secara default) -->
+    <div class="nav-mobile" id="navMobile">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+    </div>
+
+    <!-- HERO SECTION (RASIO 1:1) -->
+    <section id="beranda" class="hero">
+        <div class="hero-container"> <!-- Kontainer dengan rasio 1:1 -->
+            <div class="hero-content">
+                <h1>Halo, Saya Firman</h1>
+                <p class="tagline">Fullstack Developer dalam Pembelajaran</p>
+                <p class="deskripsi">Membuat aplikasi web fungsional & cantik untuk kebutuhan bisnis dan pribadi</p>
+                <a href="#proyek" class="btn-utama">Lihat Proyek Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="tentang" class="tentang">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="garis-pemisah"></div>
+        
+        <div class="tentang-konten">
+            <div class="profil-foto">
+                <img src="image/pp.JPEG" alt="Firman Nurcahyanto"> <!-- Ganti dengan foto mu -->
+            </div>
+            <div class="profil-teks">
+                <p>Halo! Nama saya Firman Nurcahyanto. Saya sedang belajar menjadi Fullstack Developer dengan fokus pada HTML, CSS, dan JavaScript. Saya suka mengubah ide menjadi kode yang berfungsi dan tampilannya menarik.</p>
+                <p>Sebelumnya, saya memiliki pengalaman di bidang [isi dengan bidang mu, misal: administrasi] tapi sekarang beralih ke dunia pemrograman karena tertarik dengan inovasi teknologi.</p>
+                
+                <h3 class="keahlian-judul">Keahlian yang Sedang Dikembangkan:</h3>
+                <div class="keahlian-daftar">
+                    <span><i class="fab fa-html5"></i> HTML 5</span>
+                    <span><i class="fab fa-css3-alt"></i> CSS 3</span>
+                    <span><i class="fab fa-js"></i> JavaScript</span>
+                    <span><i class="fas fa-code"></i> Responsive Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYEK SAYA -->
+    <section id="proyek" class="proyek">
+        <h2 class="section-title">Proyek Saya</h2>
+        <div class="garis-pemisah"></div>
+        
+        <div class="proyek-daftar">
+            <!-- Proyek 1 -->
+            <div class="proyek-kartu">
+                <div class="proyek-foto">
+                    <img src="porto/image/to_do_list_image.PNG" alt="Proyek To-Do List">
+                </div>
+                <div class="proyek-teks">
+                    <h3>Aplikasi To-Do List</h3>
+                    <p>Aplikasi daftar tugas dengan penyimpanan di local storage, fitur tambah/hapus/tandai selesai.</p>
+                    <a href="porto/to_do_list.html" class="btn-proyek">Lihat Detail</a> <!-- Ganti dengan link deploy -->
+                </div>
+            </div>
+
+            <!-- Proyek 2 -->
+            <div class="proyek-kartu">
+                <div class="proyek-foto">
+                    <img src="porto/image/kalkulator.PNG" alt="Proyek Kalkulator">
+                </div>
+                <div class="proyek-teks">
+                    <h3>Kalkulator Sederhana</h3>
+                    <p>Kalkulator dengan fitur operasi aritmatika dasar dan tampilan responsive.</p>
+                    <a href="porto/kalkulator.html" class="btn-proyek">Lihat Detail</a> <!-- Ganti dengan link deploy -->
+                </div>
+            </div>
+
+            <!-- Proyek 3 -->
+            <div class="proyek-kartu">
+                <div class="proyek-foto">
+                    <img src="https://via.placeholder.com/300x200" alt="Proyek Portofolio Lama">
+                </div>
+                <div class="proyek-teks">
+                    <h3>Portofolio Versi Pertama</h3>
+                    <p>Versi awal portofolio saya dengan HTML dan CSS dasar tanpa fitur responsive.</p>
+                    <a href="#" class="btn-proyek">Lihat Detail</a> <!-- Ganti dengan link deploy -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK SAYA -->
+    <section id="kontak" class="kontak">
+        <h2 class="section-title">Hubungi Saya</h2>
+        <div class="garis-pemisah"></div>
+        
+        <div class="kontak-konten">
+            <div class="kontak-info">
+                <p>Ingin berkolaborasi atau bertanya? Silakan hubungi saya melalui:</p>
+                <div class="info-daftar">
+                    <span><i class="fas fa-envelope"></i> firman.cahyantoe@gmail.com</span> <!-- Ganti dengan email mu -->
+                    <span><i class="fas fa-phone"></i> +62 8783-7067-555</span> <!-- Ganti dengan nomor mu -->
+                    <span><i class="fab fa-linkedin"></i> Firman Nurcahyanto</span> <!-- Ganti dengan LinkedIn mu -->
+                    <span><i class="fab fa-github"></i>mrEraserFreezee</span> <!-- Ganti dengan GitHub mu -->
+                </div>
+            </div>
+
+            <div class="kontak-form">
+                <form>
+                    <input type="text" placeholder="Nama Kamu" required>
+                    <input type="email" placeholder="Email Kamu" required>
+                    <textarea placeholder="Pesan Kamu" rows="4" required></textarea>
+                    <button type="submit" class="btn-kirim">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>&copy; 2025 Firman Nurcahyanto. Semua Hak Dilindungi.</p>
+    <div class="sosial-ikon">
+        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/mrEraserFreezee" class="social-link"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/biscuitcrackersss" class="social-link"><i class="fab fa-instagram"></i></a>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+:root {
+    --bg: #f4f4f4;
+    --calc: #ffffff;
+    --text: #222;
+    --accent: #4CAF50;
+    --danger: #e53935;
+}
+
+body.dark {
+    --bg: #121212;
+    --calc: #1e1e1e;
+    --text: #f4f4f4;
+    --accent: #66bb6a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background: var(--calc);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.top-bar h2 {
+    color: var(--text);
+}
+
+.top-bar button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.display {
+    background: rgba(0,0,0,0.05);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+#previous {
+    font-size: 14px;
+    color: gray;
+}
+
+#current {
+    font-size: 32px;
+    color: var(--text);
+    word-wrap: break-word;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 52px;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+    background: rgba(0,0,0,0.05);
+    color: var(--text);
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.operator {
+    background: var(--accent);
+    color: white;
+}
+
+.equal {
+    background: #2e7d32;
+    color: white;
+    font-size: 22px;
+}
+
+.clear {
+    background: var(--danger);
+    color: white;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.func {
+    background: #607d8b;
+    color: white;
+}
+
+.history {
+    margin-top: 15px;
+    max-height: 140px;
+    overflow-y: auto;
+}
+
+.history h3 {
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.history li {
+    font-size: 14px;
+    padding: 4px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
